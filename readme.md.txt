@@ -1,23 +1,15 @@
-# Flight Management System
-### Data Structures Term Project
+ Flight Management System
+Data Structures Term Project
 
-## 1. Project Overview
+ 1. Project Overview
 
 The Flight Management System is a C++ console-based application developed using three major data structures: Binary Search Tree (BST), Max-Heap, and Graph.
 
 The project manages flight records, prioritizes departures, and finds routes between airports.
 
-## 2. Technologies Used
 
-- **Language:** C++
-- **IDE:** Visual Studio
-- **File Handling:** fstream
-- **Data Structures:** BST, Max-Heap, Graph (Adjacency List)
-- **Algorithms:** Inorder Traversal, BFS, DFS
 
-## 3. Project Phases
-
-### Phase 1 – Flight Database (BST)
+ Phase 1 – Flight Database (BST)
 
 A Binary Search Tree is used to store and manage flight records. Flight ID is the unique key.
 
@@ -30,7 +22,7 @@ A Binary Search Tree is used to store and manage flight records. Flight ID is th
 
 **File:** `flights.txt`
 
-### Phase 2 – Departure Priority Queue (Max-Heap)
+ Phase 2 – Departure Priority Queue (Max-Heap)
 
 An array-based Max-Heap manages flights according to their priority scores.
 
@@ -56,7 +48,7 @@ Clearing a flight removes it from the heap but keeps its record in the BST.
 
 **File:** `priority_flights.txt`
 
-### Phase 3 – Airport Network (Graph)
+Phase 3 – Airport Network (Graph)
 
 A directed graph using an adjacency list represents airports and connecting flights.
 
